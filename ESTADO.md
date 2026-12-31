@@ -91,6 +91,9 @@ Stack real: React 19 + Vite 8 + Zustand + Supabase (store_data key-value). Ver A
   como gasto y usa tu parte en compartidos; tool nueva `finanzas_contexto` (lee `finances_context`). Verificado en vivo.
 
 ## Lo siguiente
+- **Aparcado hasta retomar LifeApp** (Josema, 31/12/2026): Inicio nuevo con las ideas del panel 2027 y ejercicios
+  en vídeo con una persona 3D realista. Investigación, licencias y plan propuesto en
+  `Pendiente implementar/Inicio 2027 y ejercicios en video/notas.md`. Nada construido.
 - **Conta, en manos de Josema** (es lo único que falta del encargo): mirarlo en el móvil — Finanzas → Conta →
   apuntar un cobro, un gasto y un pendiente, **cobrar un pendiente de verdad** (lo único de F4 que nadie ha
   visto a ojo) y ver la tabla del Año en vertical (si la columna `sticky` molesta cuando la tabla cabe entera).
